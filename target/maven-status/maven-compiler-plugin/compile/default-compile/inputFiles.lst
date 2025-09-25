@@ -1,2 +1,6 @@
 /Users/melaniebenavidesblandon/Documents/Projects/TiendaWebyPatrones/src/main/java/Tienda/ProjectConfig.java
 /Users/melaniebenavidesblandon/Documents/Projects/TiendaWebyPatrones/src/main/java/Tienda/TiendaWebyPatronesApplication.java
+/Users/melaniebenavidesblandon/Documents/Projects/TiendaWebyPatrones/src/main/java/Tienda/controllers/CategoriaController.java
+/Users/melaniebenavidesblandon/Documents/Projects/TiendaWebyPatrones/src/main/java/Tienda/domain/Categoria.java
+/Users/melaniebenavidesblandon/Documents/Projects/TiendaWebyPatrones/src/main/java/Tienda/repository/CategoriaRepository.java
+/Users/melaniebenavidesblandon/Documents/Projects/TiendaWebyPatrones/src/main/java/Tienda/services/CategoriaService.java

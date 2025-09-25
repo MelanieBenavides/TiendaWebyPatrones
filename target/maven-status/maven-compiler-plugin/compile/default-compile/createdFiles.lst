@@ -1,2 +1,6 @@
+Tienda/controllers/CategoriaController.class
 Tienda/TiendaWebyPatronesApplication.class
 Tienda/ProjectConfig.class
+Tienda/domain/Categoria.class
+Tienda/services/CategoriaService.class
+Tienda/repository/CategoriaRepository.class
